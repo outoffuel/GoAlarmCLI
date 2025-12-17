@@ -1,0 +1,29 @@
+ディレクトリ
+node_modules/
+dist/
+build/
+coverage/
+
+# 環境ファイル
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# 秘密鍵
+*.pem
+*.key
+
+# ログ
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# AWS
+.aws/
