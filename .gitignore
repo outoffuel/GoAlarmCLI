@@ -1,29 +1,68 @@
-ディレクトリ
-node_modules/
-dist/
-build/
-coverage/
+# Created by https://www.toptal.com/developers/gitignore/api/go,windows,linux
+# Edit at https://www.toptal.com/developers/gitignore?templates=go,windows,linux
 
-# 環境ファイル
-.env
-.env.local
-.env.*.local
+### Go ###
+# If you prefer the allow list template instead of the deny list, see community template:
+# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
+#
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
 
-# OS / Editor
-.DS_Store
-.idea/
-.vscode/
+# Test binary, built with `go test -c`
+*.test
 
-# 秘密鍵
-*.pem
-*.key
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
 
-# ログ
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-logs/
-*.log
+# Dependency directories (remove the comment below to include it)
+# vendor/
 
-# AWS
-.aws/
+# Go workspace file
+go.work
+
+### Linux ###
+*~
+
+# temporary files which can be created if a process still has a handle open of a deleted file
+.fuse_hidden*
+
+# KDE directory preferences
+.directory
+
+# Linux trash folder which might appear on any partition or disk
+.Trash-*
+
+# .nfs files are created when an open file is removed but is still being accessed
+.nfs*
+
+### Windows ###
+# Windows thumbnail cache files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+# Dump file
+*.stackdump
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# End of https://www.toptal.com/developers/gitignore/api/go,windows,linux
